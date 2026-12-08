@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>메인 | 내겜찾</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  background-color: #E0C16E;
+}
+
+.hero-text {
+  overflow-wrap: break-word;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+.hero h2 {
+  margin: 0 0 22px;
+  color: #241B0C;
+  font-size: 46px;
+  line-height: 1.35;
+}
+
+.hero-text > p {
+  margin: 0 0 28px;
+  color: #302717;
+}
+
+.recommend-section {
+  margin-top: 42px;
+}
+
+.recommend-section > h2 {
+  color: #7DD3FC;
+}
+
+.recommend-section .game-list {
+  grid-template-columns: 500px 680px;
+}
+
+.recommend-section .game-card:first-child {
+  grid-row: span 2;
+}
+
+.recommend-section .game-card:first-child .game-photo {
+  width: 450px;
+  height: 253px;
+}
+
+.recommend-section .game-card:not(:first-child) {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 22px;
+  align-items: center;
+}
+
+.recommend-section .game-card:not(:first-child) .game-photo {
+  width: 240px;
+  height: 156px;
+  margin-bottom: 0;
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+<header class="header">
+    <h1><a href="index.html" class="logo">내겜찾</a></h1>
+    <nav aria-label="주요 메뉴">
+      <ul class="menu">
+<li>
+<a href="index.html" aria-current="page" class="active">메인</a>
+      </li>
+<li>
+<a href="profile.html">본인 소개</a>
+      </li>
+<li>
+<a href="games.html">게임 추천</a>
+      </li>
+<li>
+<a href="goals.html">게임별 도전 목표</a>
+      </li>
+<li>
+<a href="guide.html">입문 가이드</a>
+    </li>
+</ul></nav>
+  </header>
+  <main>
+<section class="hero">
+      <div class="hero-text">
+        <h2>내 취향에 맞는<br>게임을 찾아보세요</h2>
+        <p>장르와 플레이 방식을 살펴보고 내 취향에 맞는 게임을 찾아보세요.</p>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="games.html">게임 추천 보러 가기</a>
+          <a class="btn btn-outline" href="guide.html">입문 가이드 보러 가기</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="images/minecraft.jpg" alt="Minecraft 대표 이미지">
+      </div>
+    </section>
+    <section class="recommend-section">
+      <h2>추천 게임</h2>
+      <ul class="game-list">
+      <li class="game-card game-intro">
+        <img src="images/minecraft.jpg" alt="Minecraft 대표 이미지" class="game-photo">
+        <div class="game-text">
+<h3 class="game-title">Minecraft</h3>
+        <div class="genre-list">
+<span class="genre-tag">샌드박스</span><span class="genre-tag">건축</span><span class="genre-tag">생존</span>
+</div>
+        <p class="game-desc">자원을 모으고, 얻은 자원으로 건축과 생존을 즐기는 게임입니다.</p>
+        <a class="card-link" href="games.html#minecraft">소개 보기</a>
+      </div>
+</li>
+      <li class="game-card game-intro">
+        <img src="images/monster_hunter_wilds.jpg" alt="Monster Hunter Wilds 대표 이미지" class="game-photo">
+        <div class="game-text">
+<h3 class="game-title">Monster Hunter Wilds</h3>
+        <div class="genre-list">
+<span class="genre-tag">헌팅</span><span class="genre-tag">액션</span><span class="genre-tag">RPG</span>
+</div>
+        <p class="game-desc">몬스터를 사냥하고 얻은 소재로 무기와 방어구를 만드는 게임입니다.</p>
+        <a class="card-link" href="games.html#monsterhunter">소개 보기</a>
+      </div>
+</li>
+      <li class="game-card game-intro">
+        <img src="images/genshin_impact.jpg" alt="Genshin Impact(원신) 대표 이미지" class="game-photo">
+        <div class="game-text">
+<h3 class="game-title">Genshin Impact</h3>
+        <div class="genre-list">
+<span class="genre-tag">오픈월드</span><span class="genre-tag">액션</span><span class="genre-tag">RPG</span>
+</div>
+        <p class="game-desc">여러 캐릭터와 함께 넓은 세계를 탐험하는 게임입니다.</p>
+        <a class="card-link" href="games.html#genshin">소개 보기</a>
+      </div>
+</li>
+      </ul>
+    </section>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>본인 소개 | 내겜찾</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+.profile-box {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 28px;
+  border: 1px solid #A9852F;
+  border-radius: 12px;
+  background-color: #E0C16E;
+}
+
+.profile-img {
+  width: 220px;
+  height: 283px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.profile-info {
+  flex: 1;
+  padding: 0;
+  color: #241B0C;
+  min-width: 0;
+}
+
+.profile-info ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  line-height: 2.6;
+  font-size: 18px;
+}
+
+.profile-info li {
+  margin: 0;
+}
+
+.profile-info strong {
+  display: inline-block;
+  width: 155px;
+  color: #4A3107;
+}
+
+.motivation {
+  margin: 0;
+  padding: 28px;
+  border-left: 3px solid #9D741C;
+  background-color: #E0C16E;
+  display: flex;
+  align-items: center;
+}
+
+.motivation h2 {
+  margin: 0 0 12px;
+  font-size: 24px;
+  color: #3B290B;
+}
+
+.motivation p {
+  margin: 0;
+  text-indent: 16px;
+  color: #302717;
+}
+
+main h2 {
+  color: #C4B5FD;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 760px 416px;
+  gap: 24px;
+}
+
+main > .page-title {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+main > section {
+  grid-column: 1 / -1;
+  margin-top: 12px;
+}
+
+.interest-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.interest-card {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  gap: 22px;
+  align-items: center;
+  padding: 20px;
+}
+
+.interest-card .game-photo {
+  width: 160px;
+  height: 100px;
+  margin-bottom: 0;
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+<header class="header">
+    <h1><a href="index.html" class="logo">내겜찾</a></h1>
+    <nav aria-label="주요 메뉴">
+      <ul class="menu">
+<li>
+<a href="index.html">메인</a>
+      </li>
+<li>
+<a href="profile.html" aria-current="page" class="active">본인 소개</a>
+      </li>
+<li>
+<a href="games.html">게임 추천</a>
+      </li>
+<li>
+<a href="goals.html">게임별 도전 목표</a>
+      </li>
+<li>
+<a href="guide.html">입문 가이드</a>
+    </li>
+</ul></nav>
+  </header>
+  <main>
+<h2 class="page-title">안녕하세요, 임수민입니다</h2>
+    <div class="profile-box">
+      <img src="images/profile.jpg" alt="임수민 프로필 사진" class="profile-img">
+      <div class="profile-info">
+        <ul>
+          <li>
+<strong>이름 :</strong> 임수민</li>
+          <li>
+<strong>학과 :</strong> 전자공학과</li>
+          <li>
+<strong>홈페이지 주제 :</strong> 취향에 맞는 게임 찾기</li>
+        </ul>
+      </div>
+    </div>
+    <div class="motivation">
+      <section>
+      <h2>주제 선택 동기</h2>
+      <p>
+      게임을 하고는 싶은데 찾아보면 무슨 게임을 할지 찾지 못할때가 있습니다. 그래서 게임의 태그를 이용해서 본인의 취향에 맞춰 찾은 게임을 찾아주는 홈페이지로 주제를 정했습니다         
+      </p>
+    </section>
+    </div>
+    <section>
+      <h2>관심 있는 게임</h2>
+      <ul class="game-list interest-list">
+      <li class="game-card interest-card game-intro">
+        <a href="games.html#minecraft"><img src="images/minecraft.jpg" alt="Minecraft 대표 이미지" class="game-photo"></a>
+        <div class="game-text">
+<h3 class="game-title"><a href="games.html#minecraft">Minecraft</a></h3>
+        <p class="game-desc">자원을 모아 건축하고 생존하는 게임</p>
+      </div>
+</li>
+      <li class="game-card interest-card game-intro">
+        <a href="games.html#monsterhunter"><img src="images/monster_hunter_wilds.jpg" alt="Monster Hunter Wilds 대표 이미지" class="game-photo"></a>
+        <div class="game-text">
+<h3 class="game-title"><a href="games.html#monsterhunter">Monster Hunter Wilds</a></h3>
+        <p class="game-desc">몬스터를 사냥하고 소재로 장비를 만드는 게임</p>
+      </div>
+</li>
+      <li class="game-card interest-card game-intro">
+        <a href="games.html#genshin"><img src="images/genshin_impact.jpg" alt="Genshin Impact(원신) 대표 이미지" class="game-photo"></a>
+        <div class="game-text">
+<h3 class="game-title"><a href="games.html#genshin">Genshin Impact(원신)</a></h3>
+        <p class="game-desc">여러 캐릭터와 함께 넓은 세계를 탐험하는 게임</p>
+      </div>
+</li>
+      <li class="game-card interest-card game-intro">
+        <a href="games.html#limbus"><img src="images/limbus_company.jpg" alt="Limbus Company 대표 이미지" class="game-photo"></a>
+        <div class="game-text">
+<h3 class="game-title"><a href="games.html#limbus">Limbus Company</a></h3>
+        <p class="game-desc">수감자들의 이야기와 전략적인 전투를 즐기는 게임</p>
+      </div>
+</li>
+      <li class="game-card interest-card game-intro">
+        <a href="games.html#eldenring"><img src="images/elden_ring.jpg" alt="ELDEN RING 대표 이미지" class="game-photo"></a>
+        <div class="game-text">
+<h3 class="game-title"><a href="games.html#eldenring">ELDEN RING</a></h3>
+        <p class="game-desc">넓은 세계를 탐험하며 강한 적에게 도전하는 게임</p>
+      </div>
+</li>
+      <li class="game-card interest-card game-intro">
+        <a href="games.html#slay2"><img src="images/slay_the_spire_2.jpg" alt="Slay the Spire 2 대표 이미지" class="game-photo"></a>
+        <div class="game-text">
+<h3 class="game-title"><a href="games.html#slay2">Slay the Spire 2</a></h3>
+        <p class="game-desc">카드와 유물을 조합하며 첨탑을 오르는 게임</p>
+      </div>
+</li>
+      </ul>
+    </section>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>입문 가이드 | 내겜찾</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+.guide-list {
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.guide-card {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  align-items: center;
+  gap: 32px;
+  padding: 28px;
+  border-color: #A9852F;
+}
+
+.guide-card:nth-child(2) {
+  width: 1080px;
+  margin-left: 120px;
+  grid-template-columns: minmax(0, 1fr) 260px;
+}
+
+.guide-illustration {
+  width: 260px;
+  height: 330px;
+  object-fit: contain;
+  padding: 14px;
+  border-radius: 12px;
+  background-color: #0F172A;
+}
+
+.guide-card:nth-child(2) > .guide-illustration {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.guide-card:nth-child(2) > .guide-content {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.guide-content {
+  min-width: 0;
+}
+
+.guide-card h2 {
+  margin: 0 0 16px;
+  font-size: 22px;
+  color: #3B290B;
+}
+
+.guide-card ul,
+.guide-card ol {
+  margin: 0 0 20px;
+  padding: 0 0 0 20px;
+}
+
+.guide-card:first-child ul,
+.guide-card:nth-child(3) ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 20px;
+}
+
+.guide-card li {
+  margin: 0 0 10px;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.guide-card:first-child li,
+.guide-card:nth-child(3) li {
+  margin: 0;
+}
+
+.guide-card li:nth-child(even) {
+  background-color: #D2AE4F;
+}
+
+.guide-card strong {
+  color: #4A3107;
+}
+
+.guide-content > p:last-child {
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid #9D7B2E;
+  font-size: 14px;
+}
+
+.official-panel {
+  margin-top: 30px;
+  padding: 24px;
+  border: 1px solid #A9852F;
+  border-radius: 12px;
+  background-color: #E0C16E;
+}
+
+.official-panel h2 {
+  margin: 0 0 16px;
+  font-size: 24px;
+  color: #3B290B;
+}
+
+.official-list {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.official-list li {
+  margin: 0;
+}
+
+.official-list a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 76px;
+  height: 100%;
+  padding: 12px 16px;
+  border: 1px solid #927126;
+  border-radius: 6px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 14px;
+  color: #432460;
+}
+
+.official-list a:hover {
+  color: #2C1740;
+  background-color: #D2AE4F;
+  border-color: #6F4D0C;
+}
+
+.page-title {
+  color: #F9A8D4;
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+<header class="header">
+    <h1><a href="index.html" class="logo">내겜찾</a></h1>
+    <nav aria-label="주요 메뉴">
+      <ul class="menu">
+<li>
+<a href="index.html">메인</a>
+      </li>
+<li>
+<a href="profile.html">본인 소개</a>
+      </li>
+<li>
+<a href="games.html">게임 추천</a>
+      </li>
+<li>
+<a href="goals.html">게임별 도전 목표</a>
+      </li>
+<li>
+<a href="guide.html" aria-current="page" class="active">입문 가이드</a>
+    </li>
+</ul></nav>
+  </header>
+  <main>
+<h2 class="page-title">게임을 고르기 위한 입문 가이드</h2>
+    <div class="guide-list">
+<section class="guide-card">
+      <img class="guide-illustration" src="images/guide_genres_clean.png" alt="블록, 검과 방패, 카드와 게임패드로 표현한 게임 장르" width="260" height="330">
+      <div class="guide-content">
+      <h2>1. 게임 장르 이해하기</h2>   
+    <p>어떤 활동을 재미있게 느끼는지 생각하면서 게임을 골라보세요.</p>
+      <ul>
+        <li>
+<strong>샌드박스 :</strong> 직접 목표를 정하고 건축하거나 생존하는 게임입니다.</li>
+        <li>
+<strong>헌팅 :</strong> 몬스터를 사냥하고 얻은 소재로 장비를 만드는 게임입니다.</li>
+        <li>
+<strong>오픈 월드 :</strong> 넓은 세계를 탐험하며 전투하고 캐릭터를 성장시키는 게임입니다.</li>
+        <li>
+<strong>턴제 :</strong> 매 턴 사용할 스킬과 팀 조합을 고민하는 게임입니다.</li>
+        <li>
+<strong>덱 빌딩 :</strong> 카드를 골라 덱을 만들고 조합을 활용하는 게임입니다.</li>
+      </ul>
+      <p>같은 장르라도 조작 방식과 진행 속도가 다르므로 실제 플레이 화면도 살펴보세요.</p>
+          </div>
+    </section>
+<section class="guide-card">
+      <img class="guide-illustration" src="images/guide_play_modes_clean.png" alt="혼자 게임하는 사람과 함께 게임하는 두 사람" width="260" height="330">
+      <div class="guide-content">
+      <h2>2. 혼자 또는 함께 즐길 게임 선택하기</h2>
+      <p>혼자 이야기에 집중하고 싶은지, 친구와 함께 목표를 해결하고 싶은지 생각해보세요.</p>
+      <ul>
+        <li>
+<strong>싱글 플레이 :</strong> 한 사람이 혼자 진행하는 방식입니다.</li>
+        <li>
+<strong>온라인 협동 :</strong> 인터넷으로 연결해 다른 사람과 함께 진행하는 방식입니다.</li>
+        <li>
+<strong>온라인 대전 :</strong> 다른 사람과 겨루는 방식입니다.</li>
+      </ul>
+      <p>
+        친구와 함께할 때는 지원 인원, 사용하는 기기와 게임 버전, 함께할 수 있는 콘텐츠를 확인하세요.
+      </p>
+          </div>
+    </section>
+<section class="guide-card">
+      <img class="guide-illustration" src="images/guide_checklist_clean.png" alt="준비 항목과 컴퓨터, 한국어 지원을 확인하는 그림" width="260" height="330">
+      <div class="guide-content">
+      <h2>3. 시작하기 전 확인사항 알아보기</h2>
+      <p>관심 있는 게임을 찾았다면 공식 소개 페이지에서 다음 내용을 확인하세요.</p>
+      <ol>
+        <li>
+<strong>지원 기기 :</strong> 내가 사용할 PC나 게임기에서 실행할 수 있는지 확인합니다.</li>
+        <li>
+<strong>한국어 지원 :</strong> 메뉴, 자막, 음성 중 어떤 부분이 한국어를 지원하는지 확인합니다.</li>
+        <li>
+<strong>시스템 요구 사항 :</strong> CPU, 메모리, 그래픽카드와 저장 공간을 확인합니다.</li>
+        <li>
+<strong>플레이 방식 :</strong> 혼자 또는 친구와 원하는 방식으로 즐길 수 있는지 확인합니다.</li>
+        <li>
+<strong>실제 플레이 화면 :</strong> 조작과 전투, 게임의 진행 방식을 살펴봅니다.</li>
+      </ol>
+      <p>같은 시리즈라도 작품마다 기능이 다르므로 정확한 제목을 확인하세요.</p>
+          </div>
+    </section>
+    </div>
+    <section class="official-panel">
+      <h2>게임 공식 소개</h2>
+      <ul class="official-list">
+<li><a href="https://www.minecraft.net/ko-kr/store/minecraft-java-bedrock-edition-pc" target="_blank" rel="noopener">Minecraft</a></li>
+<li><a href="https://store.steampowered.com/app/2246340/Monster_Hunter_Wilds/?l=koreana" target="_blank" rel="noopener">Monster Hunter Wilds</a></li>
+<li><a href="https://genshin.hoyoverse.com/ko/" target="_blank" rel="noopener">Genshin Impact(원신)</a></li>
+<li><a href="https://store.steampowered.com/app/1973530/Limbus_Company/?l=koreana" target="_blank" rel="noopener">Limbus Company</a></li>
+<li><a href="https://store.steampowered.com/app/1245620/ELDEN_RING/?l=koreana" target="_blank" rel="noopener">ELDEN RING</a></li>
+<li><a href="https://store.steampowered.com/app/2868840/Slay_the_Spire_2/?l=koreana" target="_blank" rel="noopener">Slay the Spire 2</a></li>
+      </ul>
+    </section>
+  </main>
+</div>
+</body>
+</html>
